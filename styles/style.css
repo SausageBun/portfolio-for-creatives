@@ -919,7 +919,7 @@ figure.project-image-test {
 
 
   .column2 {
-    grid-column: 4/6;
+    grid-column: 4/7;
     justify-content: space-between;
     height: 30vh;
   }
